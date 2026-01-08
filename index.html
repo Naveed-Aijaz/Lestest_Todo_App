@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MY Todo App</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+    <form onsubmit="add_todo(event)">
+        <fieldset>
+            <legend>Todo App</legend>
+
+            <input type="text" class="userInput" required placeholder=" Save Your Words" />
+            <button type="submit">Add</button>
+            
+        </fieldset>
+    <!-- <p>Thanks For Visiting</p>
+    <p>Regards! Naveed Aijaz&copy;</p> -->
+    <p class="copy">Thanks For Visiting Regards! Naveed Aijaz&copy;</p>
+    </form>
+
+    <div class="result"></div>
+    
+    <script src="./app.js"></script>
+</body>
+</html>
